@@ -4,6 +4,10 @@ Welcome to the Rascal wiki!
 
 Rascal is a domain specific programming language targeted at meta programming. Please visit http://www.rascal-mpl.org for details.
 
+* Please use http://bugs.rascal-mpl.org for submitting bugs and feature requests
+* Visit http://tutor.rascal-mpl.org for documentation
+* Visit http://ask.rascal-mpl.org for questions
+
 # Developers
 
 We have transferred our SVN repositories at CWI to GitHub on July 28th 2012. At least for now, the Rascal core components and all of its extensions will reside here. Please note that we might the core of Rascal to Eclipse.org soon, and leave experimental extensions here.
@@ -23,7 +27,3 @@ For cloning the Rascal core in Eclipse, you can use the following project set:
 </provider>
 </psf>
 ```
-
-***
-
-* Bugs are still tracked at http://bugs.rascal-mpl.org until further notice
