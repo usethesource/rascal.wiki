@@ -2,7 +2,7 @@ Welcome to the Rascal wiki!
 
 # Rascal users
 
-Rascal is a domain specific programming language targeted at meta programming. Please visit http://www.rascal-mpl.org for details.
+[Rascal](http://www.rascal-mpl.org) is a domain specific programming language targeted at meta programming. Please visit http://www.rascal-mpl.org for details.
 
 * Please use http://bugs.rascal-mpl.org for submitting bugs and feature requests
 * Visit http://tutor.rascal-mpl.org for documentation
@@ -10,7 +10,7 @@ Rascal is a domain specific programming language targeted at meta programming. P
 
 # Developers
 
-We have transferred our SVN repositories at CWI to GitHub on July 28th 2012. At least for now, the Rascal core components and all of its extensions will reside here. Please note that we might the core of Rascal to Eclipse.org soon, and leave experimental extensions here.
+We have transferred our SVN repositories at [CWI](http://www.cwi.nl/sen1) to GitHub on July 28th 2012. At least for now, the [Rascal](http://www.rascal-mpl.org) core components and all of its extensions will reside here. Please note that we might the core of Rascal to [Eclipse.org/IMP](http://www.eclipse.org/imp) soon, and leave experimental extensions here.
 
 ***
 
