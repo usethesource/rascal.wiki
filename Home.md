@@ -6,7 +6,7 @@ Rascal is a domain specific programming language targeted at meta programming. P
 
 # Developers
 
-We have transferred our SVN repositories at CWI to GitHub on July 28th 2012. At least for now, the Rascal core components and all of its extensions will reside here. Please note that we will might the core of Rascal to Eclipse.org soon, and leave experimental extensions here.
+We have transferred our SVN repositories at CWI to GitHub on July 28th 2012. At least for now, the Rascal core components and all of its extensions will reside here. Please note that we might the core of Rascal to Eclipse.org soon, and leave experimental extensions here.
 
 ***
 
