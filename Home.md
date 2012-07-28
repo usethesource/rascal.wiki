@@ -23,3 +23,7 @@ For cloning the Rascal core in Eclipse, you can use the following project set:
 </provider>
 </psf>
 ```
+
+***
+
+* Bugs are still tracked at http://bugs.rascal-mpl.org until further notice
