@@ -1,5 +1,5 @@
-Welcome to the Rascal wiki!
-
+Welcome to the Rascal wiki! 
+![logo](http://www.rascal-mpl.org/pub/logo.png)
 # Rascal users
 
 [Rascal](http://www.rascal-mpl.org) is a domain specific programming language targeted at meta programming. Please visit http://www.rascal-mpl.org for details.
