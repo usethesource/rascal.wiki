@@ -12,7 +12,7 @@ There are only 2 kinds of errors:
 
 # Error reporting to a user
 
-Always write to the `evaluator.getStdErr()` stream. Getting the reference to the evaluator is often just a `.` away. 
+Always write to the `evaluator.getStdErr()` stream. Getting a reference to the evaluator is often just a `.` away. 
 
 **Either to use `println`, `printf`, or `format` to trigger the auto flushing, or manually `flush` the stream after you report an error.**
 
