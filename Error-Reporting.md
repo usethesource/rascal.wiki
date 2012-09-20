@@ -5,6 +5,11 @@ There are only 2 kinds of errors:
 1. errors the user should see
 1. errors only a rascal developer should see
 
+# Definitions
+
+* **User:** develops in rascal using the plugin.
+* **Developer:** develops in java to extend rascal.
+
 # Error reporting to a user
 
 Always write to the `evaluator.getStdErr()` stream. Getting the reference to the evaluator is often just a `.` away. 
@@ -23,3 +28,6 @@ Always send the exception to `Activator.log(msg, exception)`, (no need for the `
 ## What will happen with the error?
 
 It will be reported to the errors view, which is not part of the default rascal perspective. So never report an error to this if the user might be interested in the fact that the code failed.
+
+
+_Note: we do not have a good story yet for users of the user. But since we split the messages between the `stdOut` and `stdErr`, there might be a clean solution for this._
