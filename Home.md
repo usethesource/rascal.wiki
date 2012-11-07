@@ -6,7 +6,6 @@
 
 [Rascal](http://www.rascal-mpl.org) is a domain specific programming language targeted at meta programming. Please visit http://www.rascal-mpl.org for details.
 
-* Please use http://bugs.rascal-mpl.org for submitting bugs and feature requests
 * Visit http://tutor.rascal-mpl.org for documentation
 * Visit http://ask.rascal-mpl.org for questions
 
