@@ -10,7 +10,7 @@ Welcome to the Rascal wiki!
 
 # Developers
 
-We have transferred our SVN repositories at [CWI](http://www.cwi.nl/sen1) to GitHub on July 28th 2012. At least for now, the [Rascal](http://www.rascal-mpl.org) core components and all of its extensions will reside here. Please note that we might move the core of Rascal to [Eclipse.org/IMP](http://www.eclipse.org/imp) soon, and leave experimental extensions here.
+We have transferred our SVN repositories at [CWI](http://www.cwi.nl/sen1) to GitHub on July 28th 2012. The [Rascal](http://www.rascal-mpl.org) core components and all of its extensions will reside here. Also, we will move the IMP components from eclipse.org to github soon as well.
 
 ***
 
