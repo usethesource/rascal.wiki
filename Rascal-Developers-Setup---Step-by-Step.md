@@ -1,14 +1,23 @@
+## Git setup
+Some general git tips, and a few github specific tips.
+
+* be sure to setup your name in git: ``git config --global user.name "Rascal Developer #42"``
+* be sure to setup your email address: ``git config --global user.email "rascal.developer42@cwi.nl"`` (this should match one of the email addresses in your profile) 
+* use the ssh URLs, they are easier to use, especially in [combination with public keys.](https://help.github.com/articles/generating-ssh-keys) 
+* [make sure you use the ssh over port `443` tunneling trick](https://help.github.com/articles/using-ssh-over-the-https-port) this will assure you are able to access the repository anywhere :).
+
+
 ## Clone Projects from github
 The following projects should all reside in the same workspace which you use to develop Rascal:
 
-* org.eclipse.imp.pdb
-* org.eclipse.imp.pdb.ui
-* org.eclipse.imp.pdb.values
-* org.eclipse.imp.runtime
-* AmbiDexter
-* rascal
-* rascal-eclipse
-* rascal-shell
+* [pdb](https://github.com/impulse-org/pdb)
+* [pdb.ui](https://github.com/impulse-org/pdb.ui)
+* [pdb.values](https://github.com/impulse-org/pdb.values)
+* [imp.runtime](https://github.com/impulse-org/imp.runtime)
+* [AmbiDexter](https://github.com/cwi-swat/ambidexter)
+* [rascal](https://github.com/cwi-swat/rascal)
+* [rascal-eclipse](https://github.com/cwi-swat/rascal-eclipse)
+* [rascal-shell](https://github.com/cwi-swat/rascal-shell)
 
 ## Install Additional Dependencies
 Afterwards there are still some dependencies that have to be installed as Eclipse plug-ins:
