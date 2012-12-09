@@ -140,11 +140,11 @@ Here the keyword parameters following the datatype name (```Figure```) are added
 
 The second alternative looks like this:
 ```
-            data FProperty = props(..., real shrink = 1.0, str fillColor = “white”, 
-                                                        str lineColor = “black”, …);
+data FProperty = props(..., real shrink = 1.0, str fillColor = “white”, 
+                                               str lineColor = “black”, ...);
 
 data Figure  = ellipse(Figure inner=emptyFigure(), **props)
-                     |  … ;
+             | ... ;
 ```
 
 Here the keyword parameters of another constructor (```props```) are spliced into the constructor declaration.
