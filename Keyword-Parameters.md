@@ -109,12 +109,15 @@ At the call site this solution is perfect but it is not at the data declaration 
 
 ### Reformulation 2
 Given these data declarations:
+```
             data FProperty = props(..., real shrink = 1.0, str fillColor = “white”, 
                                                         str lineColor = “black”, …);
 
 data Figure  = ellipse(Figure inner=emptyFigure(), FProperty props = props())
+```
 
 The examples can be formulated as:
+
 ```
 b1 = ellipse(props=props(shrink=0.8, fillColor="green"));
 b0 = ellipse(inner=b1, props=props(size=<150,50>, fillColor="lightGray"));
@@ -128,6 +131,7 @@ data Figure(..., real shrink = 1.0, str fillColor = “white”, str lineColor =
  =   ellipse(Figure inner=emptyFigure())
       | …;
 ```                  
+
 Here the keyword parameters following the datatype name (```Figure```) are added to each constructor of Figure,
 
 The second alternative looks like this:
@@ -138,6 +142,7 @@ The second alternative looks like this:
 data Figure  = ellipse(Figure inner=emptyFigure(), **props)
                      |  … ;
 ```
+
 Here the keyword parameters of another constructor (```props```) are spliced into the constructor declaration.
 
 With both solutions the examples can be formulated as desired:
@@ -145,6 +150,7 @@ With both solutions the examples can be formulated as desired:
 b1 = ellipse(shrink=0.8, fillColor="green");
 b0 = ellipse(inner=b1, size= <150,50>, fillColor="lightGray");
 ```
+
 The proposal is to use the first approach:
 * In data declarations, the name of the datatype maybe followed by a list of keyword parameters.
 * This list can be extended in subsequent declarations, i.,e,
