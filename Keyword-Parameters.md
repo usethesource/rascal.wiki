@@ -198,6 +198,11 @@ The interpretation of calls has to be extended as follows:
 ### Pattern Matching
 
 The matching of abstract patterns has to be adapted to perform a similar search as sketched for calls.
+
+## Potential Benefits
+
+In addition to a much more versatile parameter mechanism, keyword parameters can also play the role of annotations and even make annotations obsolete. This can have ___large benefits for achieving maximal sharing___.
+
 ## Potential Pitfalls
 
 
