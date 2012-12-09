@@ -186,10 +186,13 @@ The interpretation of calls has to be extended as follows:
 * The function name determines the set of actual functions to be called.
 * The values of all (positional and keyword) parameters are computed.
 * The function to be called from the set of functions is determined as follows:
+
 ** Reorder the parameter so that positional parameters that are referred to by name are placed in their proper position.
 ** Match the actual values of positional parameters with the corresponding formal postional parameters.
 ** Determine if the function supports all the used keyword names.
+
 * If this yields a unique choice then called the selected function and
+
 ** Bind positional formal parameters to the corresponding actual parameter value.
 ** Bind keyword formal parameters to the actual values that are given as actual keyword arguments.
 ** Bind the remaining formal keyword parameters to their default value.
