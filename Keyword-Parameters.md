@@ -11,12 +11,13 @@ Here we explore the second alternative.
 ## Current situation
 
 For constructors and function declarations the following parameters mechanisms are supported:
-Positional parameters: “standard” formal parameters like int x, but also patterns.
-Variable list of parameters (at the last parameter position): int x …
+* Positional parameters: “standard” formal parameters like ```int x```, but also patterns.
+* Variable list of parameters (at the last parameter position): ```int x …```
 
 We have experience with two libraries that use extensive lists of options and settings:
-Box has many options (indentation, token color, font, etc) all with a default value.
-This is also the case for the Figure library.
+* Box has many options (indentation, token color, font, etc) all with a default value.
+* This is also the case for the Figure library.
+
 One also sees this in, for instance, chart libraries where many options (title, subtitle, x-label, y-label, etc.) have a default value that can be overridden by the caller. It is mandatory that we provide a usable solution for this.
 ## Proposal
 
