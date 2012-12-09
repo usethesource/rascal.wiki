@@ -78,10 +78,10 @@ The proposal is to implement the main parts of Python’s keyword arguments. The
 ### Example: Figure library
 
 In the Figure library the function ellipse is a figure defined by two constructors:
+
 ```
 data Figure  = ellipse(list[FProperty] props)
-             | ellipse(Figure inner, list[FProperty] props)
-             | … ;
+             | ellipse(Figure inner, list[FProperty] props) | ... ;
 ```
 
 in other words an ellipse only gets a list of properties or an inner figure and a list of properties.
