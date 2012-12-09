@@ -80,14 +80,17 @@ The proposal is to implement the main parts of Python’s keyword arguments. The
 In the Figure library the function ellipse is a figure defined by two constructors:
 ```
 data Figure  = ellipse(list[FProperty] props)
-         | ellipse(Figure inner, list[FProperty] props)
-         | … ;
+             | ellipse(Figure inner, list[FProperty] props)
+             | … ;
 ```
+
 in other words an ellipse only gets a list of properties or an inner figure and a list of properties.
 ```FProperty``` is also a data type with many constructors including:
+
 ```
-	data FProperty = … | shrink(real f) |  fillColor(str c) | …;
+data FProperty = … | shrink(real f) |  fillColor(str c) | …;
 ```
+
 These are examples:
 ```
 b1 = ellipse(shrink(0.8), fillColor("green"));
@@ -110,8 +113,8 @@ At the call site this solution is perfect but it is not at the data declaration 
 ### Reformulation 2
 Given these data declarations:
 ```
-            data FProperty = props(..., real shrink = 1.0, str fillColor = “white”, 
-                                                        str lineColor = “black”, …);
+data FProperty = props(..., real shrink = 1.0, str fillColor = “white”, 
+                                               str lineColor = “black”, …);
 
 data Figure  = ellipse(Figure inner=emptyFigure(), FProperty props = props())
 ```
@@ -126,9 +129,10 @@ At the call site this solution is bearable but not very nice since we need to ad
 
 ### Reformulation 3 (with proposal)
 What we need is a mechanism to either add keyword parameters to all constructors of a datatype or to splice in the keywords of another constructor. The first approach looks like this:
+
 ```
 data Figure(..., real shrink = 1.0, str fillColor = “white”, str lineColor = “black”, …)
- =   ellipse(Figure inner=emptyFigure())
+      =   ellipse(Figure inner=emptyFigure())
       | …;
 ```                  
 
