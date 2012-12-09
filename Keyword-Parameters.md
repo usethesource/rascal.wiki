@@ -159,7 +159,7 @@ The proposal is to use the first approach:
 * In data declarations, the name of the datatype maybe followed by a list of keyword parameters.
 * This list can be extended in subsequent declarations, i.,e,
 ```data Figure(str lineStyle = “dotted”);``` adds a keyword parameter to an existing ADT.
-*The keyword in this list are added automatically to each constructor of the ADT.
+* The keywords in this list are added automatically to each constructor of the ADT.
 * Per constructor, specific keywords can be defined.
 
 ## Implications for the Rascal Implementation
