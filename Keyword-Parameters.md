@@ -131,9 +131,9 @@ At the call site this solution is bearable but not very nice since we need to ad
 
 What we need is a mechanism to either add keyword parameters to all constructors of a datatype or to splice in the keywords of another constructor. The first approach looks like this:
 
-```data Figure(..., real shrink = 1.0, str fillColor = “white”, str lineColor = “black”, ...)
-      =   ellipse(Figure inner=emptyFigure())  | ...;
-```                  
+```
+data Figure(..., real shrink = 1.0, str fillColor = “white”, str lineColor = “black”, ...)
+      =   ellipse(Figure inner=emptyFigure())  | ...;```                  
 
 Here the keyword parameters following the datatype name (```Figure```) are added to each constructor of Figure,
 
