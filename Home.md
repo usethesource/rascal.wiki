@@ -11,7 +11,7 @@
 
 ## Developers
 
-We have transferred our SVN repositories at [CWI](http://www.cwi.nl/sen1) to GitHub on July 28th 2012. The [Rascal](http://www.rascal-mpl.org) core components and all of its extensions will reside here. Also, we will move the IMP components from eclipse.org to github soon as well.
+We have transferred our SVN repositories at [CWI](http://www.cwi.nl/sen1) to GitHub on July 28th 2012. The [Rascal](http://www.rascal-mpl.org) core components and all of its extensions reside here. Also, we have moved the IMP components from eclipse.org to github as well.
 
 ***
 
