@@ -3,8 +3,9 @@
 ## Abstract
 
 In order to better support embedded DSLs (for prettyprinting, visualization, type-checking, …) we have two options:
-Support full-fledged syntactic extensibility.
-Add some more flexibility to our data notation so that embedded DSLs that follow the interpreter pattern (i.e., the DSL is actually a data value that is evaluated by a user-defined interpreter) can be reasonably supported.
+* Support full-fledged syntactic extensibility.
+* Add some more flexibility to our data notation so that embedded DSLs that follow the interpreter pattern (i.e., the DSL is actually a data value that is evaluated by a user-defined interpreter) can be reasonably supported.
+
 Here we explore the second alternative.
 
 ## Current situation
