@@ -128,10 +128,10 @@ b0 = ellipse(inner=b1, props=props(size=<150,50>, fillColor="lightGray"));
 At the call site this solution is bearable but not very nice since we need to add all these props keywords. At the declaration site, the props arguments has to be repeated for every constructor.
 
 ### Reformulation 3 (with proposal)
+
 What we need is a mechanism to either add keyword parameters to all constructors of a datatype or to splice in the keywords of another constructor. The first approach looks like this:
 
-```
-data Figure(..., real shrink = 1.0, str fillColor = “white”, str lineColor = “black”, ...)
+```data Figure(..., real shrink = 1.0, str fillColor = “white”, str lineColor = “black”, ...)
       =   ellipse(Figure inner=emptyFigure())  | ...;
 ```                  
 
