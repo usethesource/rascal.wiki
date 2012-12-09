@@ -84,8 +84,8 @@ data Figure  = ellipse(list[FProperty] props)
              | ellipse(Figure inner, list[FProperty] props) | ... ;
 ```
 
-in other words an ellipse only gets a list of properties or an inner figure and a list of properties.
-```FProperty``` is also a data type with many constructors including:
+in other words an ellipse only gets a list of properties or an inner figure and 
+a list of properties. ```FProperty``` is also a data type with many constructors including:
 
 ```
 data FProperty = … | shrink(real f) |  fillColor(str c) | …;
