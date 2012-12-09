@@ -133,7 +133,6 @@ What we need is a mechanism to either add keyword parameters to all constructors
 ```
 data Figure(..., real shrink = 1.0, str fillColor = “white”, str lineColor = “black”, ...)
       =   ellipse(Figure inner=emptyFigure())  | ...;
-
 ```                  
 
 Here the keyword parameters following the datatype name (```Figure```) are added to each constructor of Figure,
