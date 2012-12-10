@@ -176,6 +176,7 @@ The syntax needs to be adapted in three places:
 * Data declaration.
 * Constructor declaration
 * Function call.
+* Pattern matching
 
 For function and constructor declarations, each formal parameter may now optionally be followed by “```= Expr```”. The data declaration is extended to allow declaring keyword parameters shared by all constructors.
 
@@ -183,7 +184,10 @@ For function and constructor declarations, each formal parameter may now optiona
 
 Default values have to be added to ADTs.
 
-When printing ADT values, arguments are printed in order and keyword parameters with a value equal to their default value are suppressed.
+* When printing ADT values, arguments are printed in order and keyword parameters with a value equal to their default value are suppressed.
+* Keyword parameters have to be added to abstract INodes as well
+* Keyword parameters have to be added to IConstructors. 
+* The ConstructorType has to be extended with types for the keyword parameters.
 
 ### Interpretation of call expression
 
@@ -204,15 +208,18 @@ The interpretation of calls has to be extended as follows:
 
 The matching of abstract patterns has to be adapted to perform a similar search as sketched for calls.
 
+Also, pattern matching must be extended to be able to *ignore* keyword parameters. This is slightly different from the calls semantics, where the default values will be used. Here we want to ignore the values of keyword parameters when the parameters are not named in the pattern. This allows later to use keyword parameters instead of annotations.
+
 ## Potential Benefits
 
-In addition to a much more versatile parameter mechanism, keyword parameters can also play the role of annotations and even make annotations obsolete. This can have ___large benefits for achieving maximal sharing___.
+In addition to a much more versatile parameter mechanism, keyword parameters can also play the role of annotations and even make annotations obsolete. This can have ___large benefits for achieving maximal sharing___. However, this depends on the interpretation of pattern matching. The keyword parameters must be ignorable.
 
 ## Potential Pitfalls
 
 
 * The proposed solution places an extra burden on the call overhead and pattern matching.
 * The proposed “common” keyword parameters and the way to add keyword parameters introduces a form of inheritance. Is it sufficient for our needs?
+* Ignoring keyword parameters by default while pattern matching is kind of special and may be surprising. 
 
 ## Alternative solutions
 
