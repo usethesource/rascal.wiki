@@ -19,6 +19,11 @@ We have experience with two libraries that use extensive lists of options and se
 * This is also the case for the Figure library.
 
 One also sees this in, for instance, chart libraries where many options (title, subtitle, x-label, y-label, etc.) have a default value that can be overridden by the caller. It is mandatory that we provide a usable solution for this.
+
+Another data point is that we use data constructors often to model abstract data, while the order of the model elements are irrelevant:
+
+* UML2 or FAMIX like meta-models, such as `data Class = class(str name, set[Field] fields, set[Method] methods)`
+
 ## Proposal
 
 Notably missing are
