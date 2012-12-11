@@ -15,16 +15,5 @@ We have transferred our SVN repositories at [CWI](http://www.cwi.nl/sen1) to Git
 
 ***
 
-For cloning the Rascal core in Eclipse, you can use the following project set:
-
-```
-<?xml version="1.0" encoding="UTF-8"?>
-<psf version="2.0">
-<provider id="org.eclipse.egit.core.GitProvider">
-<project reference="1.0,https://github.com/cwi-swat/ambidexter.git,master,."/>
-<project reference="1.0,https://github.com/cwi-swat/rascal.git,master,."/>
-<project reference="1.0,https://github.com/cwi-swat/rascal-eclipse.git,master,."/>
-<project reference="1.0,https://github.com/cwi-swat/rascal-shell.git,master,."/>
-</provider>
-</psf>
-```
+For setting up a Rascal development environment read this page:
+[Rascal Developer Setup - Step by Step](Rascal-Developers-Setup---Step-by-Step)
