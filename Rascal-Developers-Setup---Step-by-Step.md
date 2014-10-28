@@ -24,3 +24,6 @@ Afterwards there are still some dependencies that have to be installed as Eclips
 
 1. Add this [Orbit Build Repository](http://download.eclipse.org/tools/orbit/downloads/drops/R20130827064939/repository/) to the Eclipse update sites.
   - And install ASM from that update site
+
+## Configure Tutor Compiler
+Optionally, if you want to run the tutor compiler, see this page: [Updating Tutor Documentation](/wiki/Updating-Tutor-Documentation).
