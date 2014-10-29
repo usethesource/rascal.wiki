@@ -6,6 +6,10 @@ Some general git tips, and a few github specific tips.
 * use the ssh URLs, they are easier to use, especially in [combination with public keys.](https://help.github.com/articles/generating-ssh-keys) 
 * [make sure you use the ssh over port `443` tunneling trick](https://help.github.com/articles/using-ssh-over-the-https-port) this will assure you are able to access the repository anywhere :).
 
+* Run this command `git config --global pull.rebase preserve` to avoid merge-commits but instead let pull rebase your unpushed commites on top of the remote commits
+   - If conflict arises, you have to fix them as before, however, you have to remember to type `git rebase --continue` instead of `git commit`
+   - If you would want to merge a branch, make sure not to use `pull`, but use `fetch` && `merge --no-ff`. 
+
 
 ## Clone Projects from github
 The following projects should all reside in the same workspace which you use to develop Rascal:
