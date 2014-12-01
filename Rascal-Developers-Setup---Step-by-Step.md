@@ -30,4 +30,4 @@ Afterwards there are still some dependencies that have to be installed as Eclips
   - And install ASM from that update site
 
 ## Configure Tutor Compiler
-Optionally, if you want to run the tutor compiler, see this page: [Updating Tutor Documentation](/wiki/Updating-Tutor-Documentation).
+Optionally, if you want to run the tutor compiler, see this page: [Updating Tutor Documentation](https://github.com/cwi-swat/rascal/wiki/Updating-Tutor-Documentation).
