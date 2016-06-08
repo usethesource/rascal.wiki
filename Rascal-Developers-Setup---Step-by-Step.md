@@ -14,20 +14,22 @@ Some general git tips, and a few github specific tips.
 ## Clone Projects from github
 The following projects should all reside in the same workspace which you use to develop Rascal:
 
-* [pdb](https://github.com/impulse-org/pdb)
-* [pdb.ui](https://github.com/impulse-org/pdb.ui)
-* [pdb.values](https://github.com/impulse-org/pdb.values)
-* [imp.runtime](https://github.com/impulse-org/imp.runtime)
-* [AmbiDexter](https://github.com/cwi-swat/ambidexter)
-* [rascal](https://github.com/cwi-swat/rascal)
-* [rascal-eclipse](https://github.com/cwi-swat/rascal-eclipse)
-* [rascal-shell](https://github.com/cwi-swat/rascal-shell)
+* [rascal.values](https://github.com/usethesource/rascal-value)
+* [impulse](https://github.com/usethesource/impulse)
+* [rascal](https://github.com/usethesource/rascal)
+* [rascal-eclipse](https://github.com/usethesource/rascal-value)
+* [rascal-shell](https://github.com/usethesource/rascal-shell)
+
+## Import into Eclipse
+
+* Import the above projects as existing projects into Eclipse, and you are all set to:
+* Run a second level Eclipse 
+* Or `Run as` the RascalShell from the rascal-shell project
+
+## Compile on commandline
+
+* In the order given above, type `mvn clean install` in every cloned project
 
 ## Install Additional Dependencies
 Afterwards there are still some dependencies that have to be installed as Eclipse plug-ins:
 
-1. Add this [Orbit Build Repository](http://download.eclipse.org/tools/orbit/downloads/drops/R20130827064939/repository/) to the Eclipse update sites.
-  - And install ASM from that update site
-
-## Configure Tutor Compiler
-Optionally, if you want to run the tutor compiler, see this page: [Updating Tutor Documentation](https://github.com/cwi-swat/rascal/wiki/Updating-Tutor-Documentation).
