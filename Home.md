@@ -7,6 +7,8 @@
 * Visit http://tutor.rascal-mpl.org for documentation
 * Visit http://ask.rascal-mpl.org for questions
 
+This wiki is meant for developer resources.
+
 ## Developers
 
 * For setting up a Rascal development environment read this page:
