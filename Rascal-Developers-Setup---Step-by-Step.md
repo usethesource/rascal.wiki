@@ -14,6 +14,7 @@ Some general git tips, and a few github specific tips.
 ## Clone Projects from github
 The following projects should all reside in the same workspace which you use to develop Rascal:
 
+* [pom.parent](http://github.com/usethesource/pom.parent)
 * [rascal.values](https://github.com/usethesource/rascal-value)
 * [impulse](https://github.com/usethesource/impulse)
 * [rascal](https://github.com/usethesource/rascal)
