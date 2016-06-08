@@ -1,5 +1,3 @@
-<img width="25%" src="http://www.rascal-mpl.org/pub/logo.png">
-
 # Welcome to the Rascal wiki! 
 
 ## Rascal users
