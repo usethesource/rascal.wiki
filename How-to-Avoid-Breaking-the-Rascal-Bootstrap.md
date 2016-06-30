@@ -10,7 +10,13 @@ Please:
 - Changing parameters of commands `rascalc`, `rascalTests`, `compileMuLibrary`
   **Validated**
 
-  _Approach_: support transition in Bootstrap script by case distinction of phase 1 and phase 2 (to use old parameters) and phase 3 and phase 4 to use the new parameters. This holds for `rascalc` and `compileMuLibrary`. For `rascalTests` always the latest version is called since it always runs tests against programs compiled by the newest compiler. 
+This holds for `rascalc` and `compileMuLibrary`. For `rascalTests` always the latest version is called since it always runs tests against programs compiled by the newest compiler (**Not validated**)
+
+  _Approach_: 
+  1. Support transition in Bootstrap script by case distinction of phase 1 and phase 2 (to use old parameters) and phase 3 and phase 4 to use the new parameters. 
+  2. Bootstrap and release
+  3. Change Bootstrap script to remove case distinctions
+  4. Bootstrap and release
 
 - Changing name/signature of Kernel functions.
 
