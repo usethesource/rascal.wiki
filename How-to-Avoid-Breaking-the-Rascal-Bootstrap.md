@@ -7,10 +7,10 @@ Please:
 
 ### Scenarios that can break the bootstrap
 
-- Changing parameters of commands like `rascal`, `rascalc`, `rascalTests`.
+- Changing parameters of commands `rascalc`, `rascalTests`, `compileMuLibrary`
   **Validated**
 
-  _Approach_: support transition in Bootstrap script
+  _Approach_: support transition in Bootstrap script by case distinction of phase 1 and phase 2 (to use old parameters) and phase 3 and phase 4 to use the new parameters. This holds for `rascalc` and `compileMuLibrary`. For `rascalTests` always the latest version is called since it always runs tests against programs compiled by the newest compiler. 
 
 - Changing name/signature of Kernel functions.
 
