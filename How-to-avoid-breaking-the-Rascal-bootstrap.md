@@ -1,0 +1,92 @@
+We are currently at the brink of switching to a development cycle where we critically depend on previously compiled code (e.g. `Kernel`, `ParserGenerator`). This page is intended to get an overall picture of breaking changes and how to remedy them.
+
+Please:
+- Add missing scenarios
+- Correct scenarios
+- Add validation per scenario (how has this scenario been tested?)
+
+### Scenarios that can break the bootstrap
+
+- Changing parameters of commands like `rascal`, `rascalc`, `rascalTests`.
+  **Validated**
+
+  _Approach_: support transition in Bootstrap script
+
+- Changing name/signature of Kernel functions.
+
+  _Approach_:
+  1. Keep old declaration.
+  2. Add declaration for new version.
+  3. Bootstrap.
+  4. Replace uses of old by new. 
+  5. Bootstrap.
+  6. Rmove declaration of old version.
+  7. Bootstrap.
+
+- Renaming a RascalPrimitive or MuPrimitive.
+
+  _Approach_: 
+  1. Keep old declaration. 
+  2. Add new declaration for renamed version.
+  3. Bootstrap.
+  4. Replace in the compiler uses of old name by new name.
+  5. Bootstrap.
+  6. Remove declaration of old name.
+  7. Bootstrap.
+
+- Changing the signature of a RascalPrimitive or MuPrimitive
+
+  _Approach_: 
+  1. Add a test in the body of the primitive whether dealing with the old or the new signature, 
+     keep the implementation of the old signature and add the implementation for the new signature. 
+  2. Bootstrap.
+  3. Replace in the compiler uses of old signature by new one.
+  4. Bootstrap. 
+  5. Remove support for old signature from the body of the primitive.
+  6. Bootstrap.
+
+- Adding field to a serialized Java class, e.g. RVMExecutable
+
+  _Approach_: add optional field to the schema of the serialization file format
+
+- Deleting field from a serialized class
+
+  _Approach_: make corresponding field in schema of the serialization file format deprecated
+
+- Changing a constructor in the RVM datatype
+
+  _Approach_: add new version and make old version deprecated
+
+- Switching to automatic compression: `|compressed+file:///.../Fac.rvm.ser.gz|` to 
+  `|file:///.../Fac.rvm.ser.gz|`
+
+  _Approach_: **unclear**
+
+- Switching serialization format BinaryReader+FST => FlatBuffers
+  _Approach_: **this looks like a huge event; no clear solution**
+
+- Moving the compiler sources to another location
+
+  _Approach_: **this looks like a huge event; no clear solution**
+
+- Deleting a Rascal language feature (e.g. annotations)
+
+  _Approach_:
+  1. Remove all uses of the feature from any Rascal code used for bootstrapping 
+     (e.g. `Kernel`, `ParserGenerator`, ...).
+  2. Bootstrap.
+  3. Remove the implementation of feature to be deleted.
+  4. Bootstrap.
+
+### Scenarios that cannot break the bootstrap:
+
+- Changing Rascal functions other than Kernel functions
+
+- Changing Java code that is unrelated to serialization
+
+- Adding a Rascal language feature (e.g. coroutines)
+  _Note_: any changes to the existing implementation should be handled according to the above approaches.
+
+- Changing IValue or Type internally, i.e. no API changes
+
+- Adding new `IValue`s or `Type`s
