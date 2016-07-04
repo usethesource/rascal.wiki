@@ -32,7 +32,7 @@ Please:
 - Renaming a RascalPrimitive or MuPrimitive.
 
   _Approach_: 
-  1. Keep old declaration. 
+  1. Keep old declaration (? why is this necessary)
   2. Add new declaration for renamed version.
   3. Bootstrap.
   4. Replace in the compiler uses of old name by new name.
