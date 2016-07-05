@@ -1,11 +1,13 @@
-We are currently at the brink of switching to a development cycle where we critically depend on previously compiled code (e.g. `Kernel`, `ParserGenerator`). This page is intended to get an overall picture of breaking changes and how to remedy them.
+We are currently at the brink of switching to a development cycle where we critically depend on previously compiled code (e.g. `Kernel`, `ParserGenerator`). This page is intended to get an overall picture of changes which break compatibility of the language and/or the runtime. Either the automated bootstrap process can cater for such breaking changes, or it can not. In the latter case we explain how to workaround the issue manually.
 
 Please:
 - Add missing scenarios
 - Correct scenarios
 - Add validation per scenario (how has this scenario been tested?)
 
-### Scenarios that will break the bootstrap (✔️ means we tested this scenario)
+### Scenarios that will break the bootstrap 
+
+✔️ means we validated the scenario indeed breaks the bootstrap and we need a workaround
 
 * [x]  _Make any test fail_ *
 
@@ -21,7 +23,9 @@ Since the Bootstrap script depends on these parameters, and it calls both the pr
   3. Change Bootstrap script to remove case distinctions
   4. Bootstrap and release
 
-### Scenarios that do not break the bootstrap (✔️ means we tested this scenario):
+### Scenarios that do not break the bootstrap:
+
+✔️ means we tested this scenario and indeed the bootstrap script will work around a language-breaking or virtual machine-breaking change by using the previously released version of the Rascal compiler:
 
 - [x] renaming a MuPrimitive; ok if you change the compiler to generate the new name and the MuPrimitive name as well
 - [ ] renaming a RascalPrimitive; 
