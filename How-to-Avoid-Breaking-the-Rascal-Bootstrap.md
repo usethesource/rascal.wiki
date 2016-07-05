@@ -21,16 +21,20 @@ Since the Bootstrap script depends on these parameters, and it calls both the pr
   3. Change Bootstrap script to remove case distinctions
   4. Bootstrap and release
 
-### Scenarios that cannot break the bootstrap (✔️ means we tested this scenario):
+### Scenarios that do not break the bootstrap (✔️ means we tested this scenario):
 
 - [x] renaming a MuPrimitive; ok if you change the compiler to generate the new name and the MuPrimitive name as well
 - [ ] renaming a RascalPrimitive; 
+- [ ] changing the signature of a MuPrimitive
+- [ ] changing the signature of a RascalPrimitive
 - [ ] Changing Rascal functions other than Kernel functions
 - [ ] Changing Java code that is unrelated to serialization
 - [ ] Adding a Rascal language feature (e.g. coroutines)  _Note_: any changes to the existing implementation should be handled according to the above approaches.
 - [ ] Changing IValue or Type internally, i.e. no API changes
 - [ ] Adding new `IValue`s or `Type`s
-- [ ] Change signature of Kernel function `rascalTests` **VALIDATED**
+- [x] Change signature of Kernel function `rascalTests` 
+- [ ] Adding field to a serialized Java class, e.g. RVMExecutable
+- [ ] Delete a field from a serialized class
 
 ### Scenarios to be validated/checked (break or not break):
 
@@ -40,36 +44,6 @@ Since the Bootstrap script depends on these parameters, and it calls both the pr
   1. First follow below working bootstrap: "Add new kernel function"
   2. Release a stable version
   3. Then follow below working bootstrap: "Remove unused kernel function"
-
-- Renaming a RascalPrimitive or MuPrimitive.
-
-  _Approach_: 
-  1. Keep old declaration (? why is this necessary)
-  2. Add new declaration for renamed version.
-  3. Bootstrap.
-  4. Replace in the compiler uses of old name by new name.
-  5. Bootstrap.
-  6. Remove declaration of old name.
-  7. Bootstrap.
-
-- Changing the signature of a RascalPrimitive or MuPrimitive
-
-  _Approach_: 
-  1. Add a test in the body of the primitive whether dealing with the old or the new signature, 
-     keep the implementation of the old signature and add the implementation for the new signature. 
-  2. Bootstrap.
-  3. Replace in the compiler uses of old signature by new one.
-  4. Bootstrap. 
-  5. Remove support for old signature from the body of the primitive.
-  6. Bootstrap.
-
-- Adding field to a serialized Java class, e.g. RVMExecutable
-
-  _Approach_: add optional field to the schema of the serialization file format
-
-- Deleting field from a serialized class
-
-  _Approach_: make corresponding field in schema of the serialization file format deprecated
 
 - Changing a constructor in the RVM datatype
 
