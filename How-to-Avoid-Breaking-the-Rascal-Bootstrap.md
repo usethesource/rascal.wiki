@@ -7,11 +7,11 @@ Please:
 
 ### Scenarios that will break the bootstrap (✔️ means we tested this scenario)
 
-* ✔️  _Make any test fail_ *
+* [x]  _Make any test fail_ *
 
 Any failing test will make the bootstrap halt. There is no other way then to fix the bug or adapt the test such that it makes sense again. 
 
-* ✔️  _Changing parameters of commandline tools `rascalc`, `compileMuLibrary`_
+* [x]  _Changing parameters of commandline tools `rascalc`, `compileMuLibrary`_
 
 Since the Bootstrap script depends on these parameters, and it calls both the previous versions from the jar and the new versions in the bin folder, the commandline parameters must never change without an intermediate step.
 
@@ -23,20 +23,13 @@ Since the Bootstrap script depends on these parameters, and it calls both the pr
 
 ### Scenarios that cannot break the bootstrap (✔️ means we tested this scenario):
 
-- ✔️ renaming a MuPrimitive is catered for by the bootstrap process
-
-- Changing Rascal functions other than Kernel functions
-
-- Changing Java code that is unrelated to serialization
-
-- Adding a Rascal language feature (e.g. coroutines)
-  _Note_: any changes to the existing implementation should be handled according to the above approaches.
-
-- Changing IValue or Type internally, i.e. no API changes
-
-- Adding new `IValue`s or `Type`s
-
-- change signature of Kernel function `rascalTests` **VALIDATED**
+- [x] renaming a MuPrimitive is catered for by the bootstrap process
+- [ ] Changing Rascal functions other than Kernel functions
+- [ ] Changing Java code that is unrelated to serialization
+- [ ] Adding a Rascal language feature (e.g. coroutines)  _Note_: any changes to the existing implementation should be handled according to the above approaches.
+- [ ] Changing IValue or Type internally, i.e. no API changes
+- [ ] Adding new `IValue`s or `Type`s
+- [ ] Change signature of Kernel function `rascalTests` **VALIDATED**
 
 ### Scenarios to be validated/checked (break or not break):
 
