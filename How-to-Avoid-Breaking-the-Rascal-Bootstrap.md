@@ -7,6 +7,10 @@ Please:
 
 ### Scenarios that will break the bootstrap:
 
+* _Make any test fail_ **VALIDATED**
+
+Any failing test will make the bootstrap halt. There is no other way then to fix the bug or adapt the test such that it makes sense again. 
+
 * _Changing parameters of commandline tools `rascalc`, `compileMuLibrary`_
   **VALIDATED**
 
