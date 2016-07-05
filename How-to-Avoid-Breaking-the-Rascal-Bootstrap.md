@@ -31,6 +31,8 @@ Since the Bootstrap script depends on these parameters, and it calls both the pr
 
 - Adding new `IValue`s or `Type`s
 
+- change signature of Kernel function `rascalTests` **VALIDATED**
+
 ### Scenarios to be validated/checked (break or not break):
 
 - Changing name/signature of Kernel functions
