@@ -7,8 +7,8 @@ Please:
 
 ### Scenarios that will break the bootstrap:
 
-- Changing parameters of commandline tools `rascalc`, `rascalTests`, `compileMuLibrary`
-  **Validated**
+- Changing parameters of commandline tools `rascalc`, `compileMuLibrary`
+  **not validated in new context**
 
 Since the Bootstrap script depends on these parameters, and it calls both the previous versions from the jar and the new versions in the bin folder, the commandline parameters must never change without an intermediate step.
 
