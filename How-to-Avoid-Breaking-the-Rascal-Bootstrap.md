@@ -27,6 +27,21 @@ Since the Bootstrap script depends on these parameters, and it calls both the pr
   3. Change Bootstrap script to remove case distinctions
   4. Bootstrap and release
 
+* [x] _Changing parameters of the Kernel function `compile` without leaving the older version in tact.
+
+This currently breaks the bootstrap like so; but I don't understand why yet:
+
+```
+BOOTSTRAP:      compiling lang::rascal::boot::Kernel (phase 1)
+getConcreteHoleVarLoc: moved up one level to get loc: <Type \type>
+getConcreteHoleVarLoc: moved up one level to get loc: <Type \type>
+getConcreteHoleVarLoc: moved up one level to get loc: <Type \type>
+BOOTSTRAP:      compiling lang::rascal::grammar::ParserGenerator (phase 1)
+BOOTSTRAP:      compiling tests (phase 1)
+org.rascalmpl.library.experiments.Compiler.RVM.Interpreter.NoSuchRascalFunction: RVMModule compile(str qname, list[loc] srcs, list[loc] libs, loc boot, loc bin)
+        at org.rascalmpl.library.experiments.Compiler.RVM.Interpreter.RVMCore.getOverloadedFunction(RVMCore.java:315)
+```
+
 ### Scenarios that do not break the bootstrap:
 
 ✔️ means we tested this scenario and indeed the bootstrap script will work around a language-breaking or virtual machine-breaking change by using the previously released version of the Rascal compiler:
