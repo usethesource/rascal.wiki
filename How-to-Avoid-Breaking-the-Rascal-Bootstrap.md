@@ -5,14 +5,13 @@ Please:
 - Correct scenarios
 - Add validation per scenario (how has this scenario been tested?)
 
-### Scenarios that will break the bootstrap:
+### Scenarios that will break the bootstrap (✔️ means we tested this scenario)
 
-* _Make any test fail_ **VALIDATED**
+* ✔️  _Make any test fail_ *
 
 Any failing test will make the bootstrap halt. There is no other way then to fix the bug or adapt the test such that it makes sense again. 
 
-* _Changing parameters of commandline tools `rascalc`, `compileMuLibrary`_
-  **VALIDATED**
+* ✔️  _Changing parameters of commandline tools `rascalc`, `compileMuLibrary`_
 
 Since the Bootstrap script depends on these parameters, and it calls both the previous versions from the jar and the new versions in the bin folder, the commandline parameters must never change without an intermediate step.
 
@@ -22,7 +21,9 @@ Since the Bootstrap script depends on these parameters, and it calls both the pr
   3. Change Bootstrap script to remove case distinctions
   4. Bootstrap and release
 
-### Scenarios that cannot break the bootstrap:
+### Scenarios that cannot break the bootstrap (✔️ means we tested this scenario):
+
+- ✔️ renaming a MuPrimitive is catered for by the bootstrap process
 
 - Changing Rascal functions other than Kernel functions
 
