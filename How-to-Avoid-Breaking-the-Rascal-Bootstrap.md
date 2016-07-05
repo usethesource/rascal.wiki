@@ -23,7 +23,8 @@ Since the Bootstrap script depends on these parameters, and it calls both the pr
 
 ### Scenarios that cannot break the bootstrap (✔️ means we tested this scenario):
 
-- [x] renaming a MuPrimitive is catered for by the bootstrap process
+- [x] renaming a MuPrimitive; ok if you change the compiler to generate the new name and the MuPrimitive name as well
+- [ ] renaming a RascalPrimitive; 
 - [ ] Changing Rascal functions other than Kernel functions
 - [ ] Changing Java code that is unrelated to serialization
 - [ ] Adding a Rascal language feature (e.g. coroutines)  _Note_: any changes to the existing implementation should be handled according to the above approaches.
