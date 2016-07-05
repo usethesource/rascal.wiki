@@ -29,18 +29,14 @@ Since the Bootstrap script depends on these parameters, and it calls both the pr
 
 * [x] _Changing parameters of the Kernel function `compile` without leaving the older version in tact.
 
-This currently breaks the bootstrap like so; but I don't understand why yet:
+We need the old version of the `compile` function at least a while longer to be able to run the tests of phase 1 and to start phase 2 of the bootstrap process. The reason is that the new compiler with the new `compile` signature will be combined using an older jar folder with the RVM which includes an older version of the RascalC command which still hardwires the old signature of `compile`.
 
-```
-BOOTSTRAP:      compiling lang::rascal::boot::Kernel (phase 1)
-getConcreteHoleVarLoc: moved up one level to get loc: <Type \type>
-getConcreteHoleVarLoc: moved up one level to get loc: <Type \type>
-getConcreteHoleVarLoc: moved up one level to get loc: <Type \type>
-BOOTSTRAP:      compiling lang::rascal::grammar::ParserGenerator (phase 1)
-BOOTSTRAP:      compiling tests (phase 1)
-org.rascalmpl.library.experiments.Compiler.RVM.Interpreter.NoSuchRascalFunction: RVMModule compile(str qname, list[loc] srcs, list[loc] libs, loc boot, loc bin)
-        at org.rascalmpl.library.experiments.Compiler.RVM.Interpreter.RVMCore.getOverloadedFunction(RVMCore.java:315)
-```
+  _Workaround_:
+  1. One can use a keyword parameter to change the signature rather than a real parameter, or:
+  2. Leave the old definition in and mark it deprecated. 
+  3. Bootstrap and release
+  4. Remove the old definition
+  5. Bootstrap again
 
 ### Scenarios that do not break the bootstrap:
 
