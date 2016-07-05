@@ -5,29 +5,40 @@ Please:
 - Correct scenarios
 - Add validation per scenario (how has this scenario been tested?)
 
-### Scenarios that can break the bootstrap
+### Scenarios that will break the bootstrap:
 
-- Changing parameters of commands `rascalc`, `rascalTests`, `compileMuLibrary`
+- Changing parameters of commandline tools `rascalc`, `rascalTests`, `compileMuLibrary`
   **Validated**
 
-  This holds for `rascalc` and `compileMuLibrary`. For `rascalTests` always the latest version is called since  it always runs tests against programs compiled by the newest compiler (**Not validated**)
+Since the Bootstrap script depends on these parameters, and it calls both the previous versions from the jar and the new versions in the bin folder, the commandline parameters must never change without an intermediate step.
 
-  _Approach_: 
+  _Workaround_: 
   1. Support transition in Bootstrap script by case distinction of phase 1 and phase 2 (to use old parameters) and phase 3 and phase 4 to use the new parameters. 
   2. Bootstrap and release
   3. Change Bootstrap script to remove case distinctions
   4. Bootstrap and release
 
-- Changing name/signature of Kernel functions.
+### Scenarios that cannot break the bootstrap:
+
+- Changing Rascal functions other than Kernel functions
+
+- Changing Java code that is unrelated to serialization
+
+- Adding a Rascal language feature (e.g. coroutines)
+  _Note_: any changes to the existing implementation should be handled according to the above approaches.
+
+- Changing IValue or Type internally, i.e. no API changes
+
+- Adding new `IValue`s or `Type`s
+
+### Scenarios to be validated/checked (break or not break):
+
+- Changing name/signature of Kernel functions
 
   _Approach_:
-  1. Keep old declaration.
-  2. Add declaration for new version.
-  3. Bootstrap.
-  4. Replace uses of old by new. 
-  5. Bootstrap.
-  6. Rmove declaration of old version.
-  7. Bootstrap.
+  1. First follow below working bootstrap: "Add new kernel function"
+  2. Release a stable version
+  3. Then follow below working bootstrap: "Remove unused kernel function"
 
 - Renaming a RascalPrimitive or MuPrimitive.
 
@@ -83,16 +94,3 @@ Please:
   2. Bootstrap.
   3. Remove the implementation of feature to be deleted.
   4. Bootstrap.
-
-### Scenarios that cannot break the bootstrap:
-
-- Changing Rascal functions other than Kernel functions
-
-- Changing Java code that is unrelated to serialization
-
-- Adding a Rascal language feature (e.g. coroutines)
-  _Note_: any changes to the existing implementation should be handled according to the above approaches.
-
-- Changing IValue or Type internally, i.e. no API changes
-
-- Adding new `IValue`s or `Type`s
