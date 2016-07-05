@@ -86,11 +86,14 @@ Since the Bootstrap script depends on these parameters, and it calls both the pr
   _Approach_: **unclear**
 
 - Switching serialization format BinaryReader+FST => FlatBuffers
+
   _Approach_: **this looks like a huge event; no clear solution**
 
 - Moving the compiler sources to another location
 
   _Approach_: **this looks like a huge event; no clear solution**
+
+  Note: if the tests run after this move, then I don't see a problem for the bootstrap not to work.
 
 - Deleting a Rascal language feature (e.g. annotations)
 
