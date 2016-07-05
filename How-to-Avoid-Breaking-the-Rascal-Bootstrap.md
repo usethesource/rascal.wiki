@@ -13,9 +13,9 @@ Please:
 
 Any failing test will make the bootstrap halt. There is no other way then to fix the bug or adapt the test such that it makes sense again. 
 
-* [ ] Remove a Rascal language feature which is used by the compiler or type checker code itself
+* [x] Remove a Rascal language feature which is used by the compiler or type checker code itself
 
-That is just not possible. You have to first rewrite the source code of the compiler to avoid using the deprecated feature.
+That is just not possible. You have to first rewrite the source code of the compiler to avoid using the deprecated feature. The previous compiler will not help of course, so it would be good to introduce first an analysis to the type checker to mark the deprecated feature. That way you and other users can be helped by the IDE to remove the old feature before it becomes unsupported.
 
 * [x]  _Changing parameters of commandline tools `rascalc`, `compileMuLibrary`_
 
