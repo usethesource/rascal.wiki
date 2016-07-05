@@ -13,6 +13,10 @@ Please:
 
 Any failing test will make the bootstrap halt. There is no other way then to fix the bug or adapt the test such that it makes sense again. 
 
+* [ ] Remove a Rascal language feature which is used by the compiler or type checker code itself
+
+That is just not possible. You have to first rewrite the source code of the compiler to avoid using the deprecated feature.
+
 * [x]  _Changing parameters of commandline tools `rascalc`, `compileMuLibrary`_
 
 Since the Bootstrap script depends on these parameters, and it calls both the previous versions from the jar and the new versions in the bin folder, the commandline parameters must never change without an intermediate step.
@@ -39,40 +43,11 @@ Since the Bootstrap script depends on these parameters, and it calls both the pr
 - [x] Change signature of Kernel function `rascalTests` 
 - [ ] Adding field to a serialized Java class, e.g. RVMExecutable
 - [ ] Delete a field from a serialized class
-
-### Scenarios to be validated/checked (break or not break):
-
-- Changing name/signature of Kernel functions
-
-  _Approach_:
-  1. First follow below working bootstrap: "Add new kernel function"
-  2. Release a stable version
-  3. Then follow below working bootstrap: "Remove unused kernel function"
-
-- Changing a constructor in the RVM datatype
-
-  _Approach_: add new version and make old version deprecated
-
-- Switching to automatic compression: `|compressed+file:///.../Fac.rvm.ser.gz|` to 
+- [ ] Changing name or signature of Kernel function `compile` or `compileAndLink`
+- [ ] Change a constructor in the RVM datatype
+- [ ] Switching to automatic compression: `|compressed+file:///.../Fac.rvm.ser.gz|` to 
   `|file:///.../Fac.rvm.ser.gz|`
+- [ ] Switching serialization format
+- [ ] Moving the compiler sources to another location
+- [ ] Removing a Rascal language feature which is not used by the compiler or any of the tests
 
-  _Approach_: **unclear**
-
-- Switching serialization format BinaryReader+FST => FlatBuffers
-
-  _Approach_: **this looks like a huge event; no clear solution**
-
-- Moving the compiler sources to another location
-
-  _Approach_: **this looks like a huge event; no clear solution**
-
-  Note: if the tests run after this move, then I don't see a problem for the bootstrap not to work.
-
-- Deleting a Rascal language feature (e.g. annotations)
-
-  _Approach_:
-  1. Remove all uses of the feature from any Rascal code used for bootstrapping 
-     (e.g. `Kernel`, `ParserGenerator`, ...).
-  2. Bootstrap.
-  3. Remove the implementation of feature to be deleted.
-  4. Bootstrap.
