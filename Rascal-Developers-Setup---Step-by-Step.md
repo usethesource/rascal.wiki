@@ -1,4 +1,4 @@
-## Git setup
+# Prequel: Git Setup
 Some general git tips, and a few github specific tips.
 
 * be sure to setup your name in git: ``git config --global user.name "Rascal Developer #42"``
@@ -10,6 +10,36 @@ Some general git tips, and a few github specific tips.
    - If conflict arises, you have to fix them as before, however, you have to remember to type `git rebase --continue` instead of `git commit`
    - If you would want to merge a branch, make sure not to use `pull`, but use `fetch` && `merge --no-ff`. 
 
+
+# Binary Build Artifacts
+
+Binary builds (of development snapshots and released versions) of usethesource artifacts are available from our own repository. This implies that if you are interested in contribution to a single usethesource project, it should mostly suffice to check solely that specific source repository. All other dependencies are provided as binary artifacts. 
+
+The locations of our binary artifact repository is pre-configured in the build configurations of current usethesource projects. There's nothing more to do. For reference we exemplify how to add usethesource dependencies to other projects. In case you use Maven for dependency management, you have to add another repository location to your pom.xml file:
+
+```
+<repositories>
+	<repository>
+		<id>usethesource</id>
+		<url>http://nexus.rascal-mpl.org/repository/maven-public/</url>
+	</repository>
+</repositories>
+```
+
+Furthermore, you have to declare the project an version as a dependency. In this example we use capsule version 0.2.0 as an example. To reference this specific version, insert the following snippet in your pom.xml file:
+
+```
+<dependency>
+	<groupId>io.usethesource</groupId>
+	<artifactId>capsule</artifactId>
+	<version>0.2.0</version>
+</dependency>
+```
+
+Snippets for other build tools and dependency management systems may vary slightly.
+
+
+# @Deprecated Step-by-Step Guide
 
 ## Clone Projects from github
 The following projects should all reside in the same workspace which you use to develop Rascal:
@@ -33,4 +63,3 @@ The following projects should all reside in the same workspace which you use to 
 
 ## Install Additional Dependencies
 Afterwards there are still some dependencies that have to be installed as Eclipse plug-ins:
-
