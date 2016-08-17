@@ -39,6 +39,35 @@ Furthermore, you have to declare the project an version as a dependency. In this
 Snippets for other build tools and dependency management systems may vary slightly.
 
 
+# Building and Running Projects
+
+usethesource projects are built independently of your preferred IDE with Maven. The recommended way to import a project in your preferred IDE is to import them as Maven project (e.g., Eclipse offers a "Import existing Maven Project" option).
+
+ 
+
+## Running a Rascal REPL
+
+To run the latest version of Rascal from command line, we suggest you to clone the rascal-shell project and start up the REPL by invoking `mvn exec:java`. Here's a complete example:
+
+```
+git clone git@github.com:usethesource/rascal-shell.git
+cd ./rascal-shell
+
+mvn clean package
+mvn exec:java
+```
+
+Alternatively, a build of rascal-shell also produces an uber-jar that contains all it's dependencies. To execute the self contained jar, follow the following steps:
+
+```
+git clone git@github.com:usethesource/rascal-shell.git
+cd ./rascal-shell
+
+mvn clean package
+java -jar ./rascal-shell-current.jar
+```
+
+
 # @Deprecated Step-by-Step Guide
 
 ## Clone Projects from github
