@@ -68,6 +68,36 @@ java -jar ./rascal-shell-current.jar
 ```
 
 
+
+## Building the Rascal Eclipse Plugin
+
+The usethesource/rascal-eclipse project contains the codebase for a Rascal Eclipse plugin. The project consists of a set of OSGi conforming modules that are built with the maven/tycho plugin. The sources can be obtained by executing the following commands:
+
+```
+git clone git@github.com:usethesource/rascal-eclipse.git
+cd ./rascal-eclipse
+```
+
+The Rascal Eclipse plugin consists of three sub-modules: 1) rascal-eclipse, 2) rascal-feature, and 3) rascal-update-site.
+
+```
+.
+|-- pom.xml
+|-- rascal-eclipse
+|-- rascal-feature
+`-- rascal-update-site
+```
+
+Invoking a build on the top-level module causes a build of all sub-modules.
+
+```
+mvn clean package
+```
+
+Each top level build does produce a build of a p2 update site for the Rascal Eclipse plugin. Both in the `./rascal-update-site/target` folder and as `rascal-update-site/target/rascal-update-site-${version}.zip` ZIP file. The resulting update site can instantly be installed and tested in an Eclipse instance.
+
+
+
 # @Deprecated Step-by-Step Guide
 
 ## Clone Projects from github
