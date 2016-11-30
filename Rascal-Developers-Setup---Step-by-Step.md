@@ -47,24 +47,24 @@ usethesource projects are built independently of your preferred IDE with Maven. 
 
 ## Running a Rascal REPL
 
-To run the latest version of Rascal from command line, we suggest you to clone the rascal-shell project and start up the REPL by invoking `mvn exec:java`. Here's a complete example:
+To run the latest version of Rascal from command line, we suggest you to clone the rascal project and start up the REPL by invoking `mvn exec:java`. Here's a complete example:
 
 ```
-git clone git@github.com:usethesource/rascal-shell.git
-cd ./rascal-shell
+git clone git@github.com:usethesource/rascal.git
+cd ./rascal
 
 mvn clean package
 mvn exec:java
 ```
 
-Alternatively, a build of rascal-shell also produces an uber-jar that contains all it's dependencies. To execute the self contained jar, follow the following steps:
+Alternatively, a build of rascal also produces an uber-jar that contains all it's dependencies. To execute the self contained jar, follow the following steps:
 
 ```
-git clone git@github.com:usethesource/rascal-shell.git
-cd ./rascal-shell
+git clone git@github.com:usethesource/rascal.git
+cd ./rascal
 
 mvn clean package
-java -jar ./rascal-shell-current.jar
+java -jar ./rascal-current.jar
 ```
 
 
@@ -104,11 +104,10 @@ Each top level build does produce a build of a p2 update site for the Rascal Ecl
 The following projects should all reside in the same workspace which you use to develop Rascal:
 
 * [rascal-pom-parent](http://github.com/usethesource/rascal-pom-parent)
-* [rascal-valuesvalues](https://github.com/usethesource/rascal-value)
+* [rascal-values](https://github.com/usethesource/rascal-value)
 * [impulse](https://github.com/usethesource/impulse)
 * [rascal](https://github.com/usethesource/rascal)
 * [rascal-eclipse](https://github.com/usethesource/rascal-value)
-* [rascal-shell](https://github.com/usethesource/rascal-shell)
 
 ## Import into Eclipse
 
