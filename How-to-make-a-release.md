@@ -1,6 +1,6 @@
 # New stable release
 
-@msteindorfer/@joukestoel : please explain the mvn steps?
+__@msteindorfer/@joukestoel : please explain the mvn steps?__
 
 # New intermediate bootstap release until we do semver 
 
@@ -8,6 +8,7 @@ Until we do semantic versioning correctly and we release more often, we might wa
 
 The following hack works, at the moment:
 
+__please add how to "tag" the new bootstrap version__
 
 1. Make sure the build server is finished building the rascal-shell
 2. Test that the new http://update.rascal-mpl.org/console/rascal-shell-unstable.jar works as the bootstrap source
