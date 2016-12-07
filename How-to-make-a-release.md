@@ -8,10 +8,12 @@ Until we do semantic versioning correctly and we release more often, we might wa
 
 The following hack works, at the moment:
 
-__please add how to "tag" the new bootstrap version__
-
 1. Make sure the build server is finished building the rascal-shell
 2. Test that the new http://update.rascal-mpl.org/console/rascal-shell-unstable.jar works as the bootstrap source
 3. login to `ssh daybuild@update.rascal-mpl.org`
 4. `cd www/vhosts/update.rascal-mpl.org/console`
 5. `curl -L http://update.rascal-mpl.org/console/rascal-shell-unstable.jar > rascal-shell-<newVersion>.jar`
+6. Go to [the latest unstable build](http://ci.usethesource.io/job/usethesource/job/rascal/job/master/lastSuccessfulBuild/) and copy the revision hash
+7. go to your local rascal clone, `git fetch` to at least be up to date (if there are not open changes you can also just `git pull`).
+8. create the tag: `git tag v0.8.3-bs5 <revision>` 
+9. publish the tag: `git push origin v0.8.3-bs5`
