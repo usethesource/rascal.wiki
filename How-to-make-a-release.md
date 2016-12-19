@@ -12,7 +12,7 @@ The following hack works, at the moment:
 2. Test that the new http://update.rascal-mpl.org/console/rascal-shell-unstable.jar works as the bootstrap source
 3. login to `ssh daybuild@update.rascal-mpl.org`
 4. `cd www/vhosts/update.rascal-mpl.org/console`
-5. `curl -L http://update.rascal-mpl.org/console/rascal-shell-unstable.jar > rascal-shell-<newVersion>.jar`
+5. `curl -L http://update.rascal-mpl.org/console/rascal-shell-unstable.jar > rascal-<newVersion>.jar`
 6. Go to [the latest unstable build](http://ci.usethesource.io/job/usethesource/job/rascal/job/master/lastSuccessfulBuild/) and copy the revision hash
 7. go to your local rascal clone, `git fetch` to get up to date with remote (if there are no open changes you can also just `git pull`).
 8. create the tag: `git tag v<newVersion> <revision>`
