@@ -18,4 +18,4 @@ The following hack works, at the moment:
 8. create the tag: `git tag v<newVersion> <revision>` (for example: `git tag v0.8.5 a3b2c1...`)
 9. publish the tag: `git push origin v<newVersion>`
 
-After this, you can edit `pom.xml` and change the bootstrap version number to `v<newVersion>`, `git add, commit, push` to let all users roll to the next bootstrapped version.
+After this, you can edit `pom.xml` and change the bootstrap version number to `v<newVersion>` (e.g. `<rascal.boot.version>0.8.4-bs</rascal.boot.version>`). Then `git add, commit, push` to let all users roll to the next bootstrapped version.
