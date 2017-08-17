@@ -1,6 +1,16 @@
-# New stable release
+Note that continuous unstable releases are produced by the build server at http://ci.usethesource.io
 
-__@msteindorfer/@joukestoel : please explain the mvn steps?__
+# New stable release for Rascal
+
+0. First assume you have released all the dependencies correctly already , including capsule and vallang.
+1. `cd yourRascalCloneDirectory`
+2. `git pull` to find out nothing has changed since your last test run and the continuous integration build. If something did change, it's time to reconsider your plan for a stable release.
+3. `mvn release:prepare` and give the release a version number and the new target version as well
+4. if that went well: `mvn release:perform`
+
+# New stable release for Rascal Eclipse
+
+TODO: explain the steps
 
 # New intermediate bootstap release until we do semver 
 
