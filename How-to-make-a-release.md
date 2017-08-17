@@ -1,6 +1,8 @@
-Note that continuous unstable releases are produced by the build server at http://ci.usethesource.io
+Note that continuous unstable releases are produced by the build server at http://ci.usethesource.io producing continuous releases at http://nexus.usethesource.io/content/repositories/snapshots/
 
 # New stable release for Rascal
+
+The following steps produce a new consolidated and bundled jar file on the nexus repository at http://nexus.usethesource.io/content/repositories/releases/. We assume you have configured maven by providing passwords for this server in your `settings.xml`.
 
 0. First assume you have released all the dependencies correctly already , including capsule and vallang.
 1. `cd yourRascalCloneDirectory`
