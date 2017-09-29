@@ -11,7 +11,7 @@ At https://update.rascal-mpl.org/libs/ we publish a set of Eclipse features whic
 7. Go to <http://ci.usethesource.io/> and edit the configuration of the SWAT organisation to include the new project name as one of the projects to search for a Jenkinsfile.
 8. Edit `rascal-eclipse-libraries/pom.xml` and add your new project as a module
 9. Copy `-r` an existing feature project to a new project: `cp -r rascal-eclipse-libraries/clair rascal-eclipse-libraries/my-project`
-10. Edit `rascal-eclipse-libraries/my-project/feature.xml to contain the right information
+10. Edit `rascal-eclipse-libraries/my-project/feature.xml` to contain the right information (pay attention to the title, the license, the URL)
 11. `git commit -am "added new feature"; git push`
 12. Done. 
 
