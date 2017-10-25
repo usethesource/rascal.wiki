@@ -8,7 +8,12 @@ The following steps produce a new consolidated and bundled jar file on the nexus
 1. `cd yourRascalCloneDirectory`
 2. `git pull` to find out nothing has changed since your last test run and the continuous integration build. If something did change, it's time to reconsider your plan for a stable release.
 3. `mvn release:prepare` and give the release a version number and the new target version as well
-4. if that went well: `mvn release:perform`
+4. if that went well: `git checkout jenkins-deploy`
+5. forward the deploy branch to the last deployed tag `git merge --ff-only v<version that was just released>` 
+6. `git push origin jenkins-deploy` 
+8. `git checkout master` to return to your normal branch
+7. the deploy will now run on the jenkins server, and will appear on nexus on completion
+
 
 # New stable release for Rascal Eclipse
 
@@ -18,13 +23,17 @@ The following steps produce a new consolidated and bundled jar file on the nexus
 4. `mvn clean package` to see if it works
 5. make a commit
 6. `git tag v<version> HEAD` to tag the current release
-7. `mvn clean deploy` to publish it (or do it on the release server)
 7. grep for the current version
 8. bump all instances and add back `-SNAPSHOT` or `.qualifier` for the pom.xml and the other files
 9. `mvn clean package` to test again
 10. commit
 11. `git push`
 12. `git push origin v<version>` to push the tag
+4. `git checkout jenkins-deploy`
+5. forward the deploy branch to the last deployed tag `git merge --ff-only v<version>` 
+6. `git push origin jenkins-deploy` 
+8. `git checkout master` to return to your normal branch
+7. the deploy will now run on the jenkins server, and will appear on nexus on completion
 
 # New intermediate bootstap release until we do semver 
 
