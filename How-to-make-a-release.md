@@ -21,7 +21,7 @@ The following steps produce a new consolidated and bundled jar file on the nexus
 2. remove snapshot (pom.xml) and qualifier (MANIFEST.MF/plugin.xml) postfixes
 3. also make sure all dependencies are pointing to non-snapshot releases
 4. `mvn clean package` to see if it works
-5. make a commit
+5. make a release commit
 6. `git tag v<version> HEAD` to tag the current release
 7. grep for the current version
 8. bump all instances and add back `-SNAPSHOT` or `.qualifier` for the pom.xml and the other files
