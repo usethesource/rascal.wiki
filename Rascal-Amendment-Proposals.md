@@ -1,0 +1,6 @@
+The following documents are works in progress; thoughts on future changes to Rascal which may or may not be turned into actual maintenance [projects](https://github.com/usethesource/rascal/projects) on the language.
+
+* RAP 1 : missing
+* [RAP 2: types are parsers](https://docs.google.com/a/vinju.org/document/d/1h1j1R_BHWUv4oR72ILKYr_IMXrKejVDbtblQe0wQ6xA/edit?usp=sharing)
+* [RAP 3: concrete patterns for external parsers](https://docs.google.com/document/d/1pLCzIauiNY2X-GUa-qGXDHFpKy-LRTXV9utMU973cU4/edit?usp=sharing)
+* [RAP 4: rascal functions documented](https://docs.google.com/a/vinju.org/document/d/1zSGTlEFwg2uDlYAXX6DtDzMjEshsk5rrRjYxerNdRG4/edit?usp=sharing)
