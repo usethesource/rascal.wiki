@@ -13,13 +13,13 @@ The following steps produce a new consolidated and bundled jar file on the nexus
 6. `git push origin jenkins-deploy` 
 8. `git checkout master` to return to your normal branch
 7. the deploy will now run on the jenkins server, and will appear on nexus on completion
-
+8. it's time to think about updating the version of the dependency of rascal-eclipse on rascal in `rascal-eclipse/rascal-eclipse/pom.xml` 
 
 # New stable release for Rascal Eclipse
 
 1. grep for current version
 2. remove snapshot (pom.xml) and qualifier (MANIFEST.MF/plugin.xml) postfixes
-3. also make sure all dependencies are pointing to non-snapshot releases
+3. also make sure all dependencies are pointing to non-snapshot releases; are we using the latest release of the rascal project too?
 4. `mvn clean package` to see if it works
 5. make a release commit
 6. `git tag v<version> HEAD` to tag the current release
