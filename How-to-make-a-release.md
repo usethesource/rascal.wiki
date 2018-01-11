@@ -19,7 +19,10 @@ The following steps produce a new consolidated and bundled jar file on the nexus
 
 1. grep for current version
 2. remove snapshot (pom.xml) and qualifier (MANIFEST.MF/plugin.xml) postfixes
-3. also make sure all dependencies are pointing to non-snapshot releases; are we using the latest release of the rascal project too?
+3. also make sure all dependencies are pointing to non-snapshot releases; 
+   * Are we using the latest release of the rascal project too? 
+   * Do not forget about the feature projects and the update site. 
+   * Also make sure to have a stable release of impulse before releasing 
 4. `mvn clean package` to see if it works
 5. make a release commit
 6. `git tag v<version> HEAD` to tag the current release
