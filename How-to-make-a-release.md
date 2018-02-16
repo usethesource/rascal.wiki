@@ -47,7 +47,7 @@ The following hack works, at the moment:
 1. Make sure the build server is finished building the rascal-shell
 2. Test that the new http://update.rascal-mpl.org/console/rascal-shell-unstable.jar works as the bootstrap source
 3. login to `ssh daybuild@update.rascal-mpl.org`
-4. `cd www/vhosts/update.rascal-mpl.org/console`
+4. `cd www/vhosts/update.rascal-mpl.org/new/console`
 5. `curl -L http://update.rascal-mpl.org/console/rascal-shell-unstable.jar > rascal-<newVersion>.jar`
    * verify that the download worked.
 6. Go to [the latest unstable build](http://ci.usethesource.io/job/usethesource/job/rascal/job/master/lastSuccessfulBuild/) and copy the revision hash (`a3b2c1.....` for example)
