@@ -6,3 +6,4 @@ The following documents are works in progress; thoughts on future changes to Ras
 * [RAP 4: rascal functions documented](https://docs.google.com/a/vinju.org/document/d/1zSGTlEFwg2uDlYAXX6DtDzMjEshsk5rrRjYxerNdRG4/edit?usp=sharing)
 * [RAP 5: a single _exact_ number type](https://docs.google.com/document/d/1Sk4Ach9fQ58LjbUxFh_PFWYYQw1Em3dKuuxXlDMb36k/edit?usp=sharing)
 * [RAP 6: disentangle semantics of import and extend](https://docs.google.com/document/d/1a4XK35Sbzm6ciSJS5_GnIJu7Ry4pY2DT7sD32yHUWVk/edit?usp=sharing)
+* [RAP 7: final pattern variables](https://docs.google.com/document/d/1jfjAkQPfn2aokXeXclJv6cyx_yJC-MnsJVRS1Q-ohd4/edit?usp=sharing)
