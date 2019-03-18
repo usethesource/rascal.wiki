@@ -8,5 +8,7 @@ The following documents are works in progress; thoughts on future changes to Ras
 * [RAP 6: disentangle semantics of import and extend](https://docs.google.com/document/d/1a4XK35Sbzm6ciSJS5_GnIJu7Ry4pY2DT7sD32yHUWVk/edit?usp=sharing)
 * [RAP 7: final pattern variables](https://docs.google.com/document/d/1jfjAkQPfn2aokXeXclJv6cyx_yJC-MnsJVRS1Q-ohd4/edit?usp=sharing)
 * [RAP 8: simple and almost safe concurrency](https://docs.google.com/document/d/1NqmU-CmUdaQs4JusCvgN-cdpPwiAc9iESKL5_HtMi48/edit?usp=sharing)
-* [RAP 9: causes and traces for exceptions](https://docs.google.com/document/d/10Kql-u0092GVJP4Fa7Xq1wg3afP-OXuZLTfnmH_mpVo/edit?usp=sharing)
+* [RAP 9: 
+Events: a simple unified intermediate format for exceptions, errors and test results
+](https://docs.google.com/document/d/10Kql-u0092GVJP4Fa7Xq1wg3afP-OXuZLTfnmH_mpVo/edit?usp=sharing)
 * [RAP 10: concurrent source location access](https://docs.google.com/document/d/1aiEKBenswYSqZyHvsi2p0vA8LTz-fzgmXYRNjHxDpvM/edit?usp=sharing)
