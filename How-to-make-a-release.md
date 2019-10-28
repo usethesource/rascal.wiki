@@ -8,6 +8,7 @@ The following steps produce a new consolidated and bundled jar file on the nexus
 1. `cd yourRascalCloneDirectory`
 2. `git pull` to find out nothing has changed since your last test run and the continuous integration build. If something did change, it's time to reconsider your plan for a stable release.
 3. `mvn release:prepare` and give the release a version number and the new target version as well
+4. then to clean up you have to: `mvn release:clean`
 4. if that went well: `git checkout jenkins-deploy`
 5. forward the deploy branch to the last deployed tag `git merge --ff-only v<version that was just released>` 
 6. `git push origin jenkins-deploy` 
