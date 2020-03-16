@@ -8,3 +8,7 @@
 - [ ] Can create new Rascal module using the wizard
 - [ ] Can edit Rascal file in Rascal project
 - [ ] Save on Rascal file triggers type-checker
+- [ ] Rascal outline works
+- [ ] Rascal navigator works
+- [ ] Rascal navigator displays working sets
+- [ ] Rascal navigator displays interpreter's search path
