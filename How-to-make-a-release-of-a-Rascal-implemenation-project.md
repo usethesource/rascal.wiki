@@ -1,6 +1,9 @@
 Note that continuous unstable releases are produced by the build server at http://ci.usethesource.io producing continuous releases at http://nexus.usethesource.io/content/repositories/snapshots/
 
-# New stable release for Rascal and Rascal-eclipse projects
+# New stable release for usethesource projects
+
+* This holds for projects like vallang, typepal, rascal, rascal-eclipse, etc. Each "release" described here is for a single project. 
+* Releasing a stable release of Rascal is done by registering an issue with the Rascal project with the "Release" template. A full TODO list is contained in that issue template.
 
 The following steps produce a new consolidated and bundled jar file on the nexus repository at http://nexus.usethesource.io/content/repositories/releases/. We assume you have configured maven by providing passwords for this server in your `settings.xml`.
 
