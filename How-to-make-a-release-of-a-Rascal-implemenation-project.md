@@ -22,6 +22,9 @@ The following steps produce a new consolidated and bundled jar file on the nexus
 *Releasing rascal-vscode-extension*
 
 0. Set proper version information in package.json
+1. Create release issue from the template on the rascal-language-servers project on github
+2. Go through all the steps in the issue template
+3. `cd rascal-lsp; mvn release:prepare
 1. `git tag vNewVersion`
 2. `git push --tags` 
 3. the deploy will now run on the Github Actions server, and will appear on the MS VScode extension marketplace automatically on success
