@@ -14,4 +14,5 @@ Events: a simple unified intermediate format for exceptions, errors and test res
 * [RAP 10: concurrent source location access](https://docs.google.com/document/d/1aiEKBenswYSqZyHvsi2p0vA8LTz-fzgmXYRNjHxDpvM/edit?usp=sharing)
 * [RAP 11: new datetime implementation plus support for partial datetime](https://docs.google.com/document/d/1xXRZnPBifewgKs57mRYBI75QjSF5Hg-Lw9tQ_STWtQQ/edit?usp=sharing)
 * [RAP 12: separate string editing from visit statement](https://docs.google.com/document/d/1GUR2-0NJsiWzTumGwvs9sD_Wbs3aqQaPgefZbKnjy30/edit?usp=sharing)
+* [RAP 13: name-parametrized syntax modifiers](https://docs.google.com/document/d/1V8i6JKLmq-FK6fgHvNluE9XcDDqbcCV-i1jcN4hEdNM/edit?usp=sharing)
 * [RAP 14: compatibility](https://docs.google.com/document/d/1-xV3XpRC16mqNw1dKndQE13uOmTykED1ZhiowJQ69Ac/edit?usp=sharing) 
